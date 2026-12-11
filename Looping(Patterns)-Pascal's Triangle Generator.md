@@ -3,7 +3,9 @@
 This project demonstrates a simple Python program to generate **Pascal’s Triangle**, where the number of rows is provided by the user.
 
 ---
+Name: Moshikaa Suresh
 
+Reg No:26000027
 ## 🎯 Aim
 
 To write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
@@ -27,9 +29,28 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+
+```python
+from math import factorial
+
+rows = int(input("Enter the number of rows: "))
+
+for n in range(rows):
+    print(" " * (rows - n - 1), end="")
+    for k in range(n + 1):
+        val = factorial(n) // (factorial(k) * factorial(n - k))
+        print(val, end=" ")
+    print()
+```
 
 ## Sample Output
-
+```text
+Enter the number of rows: 5
+    1 
+   1 1 
+  1 2 1 
+ 1 3 3 1 
+1 4 6 4 1 
+```
 ## Result
-
+The program generates and prints Pascal's Triangle for the user-specified number of rows.
