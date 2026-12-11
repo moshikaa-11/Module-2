@@ -1,5 +1,7 @@
 # Built-in Functions -Binary Conversion Using Built-in Functions in Python
+Name: Moshikaa Suresh
 
+Reg No: 26000027
 ## 🎯 Aim
 To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
 
@@ -9,9 +11,15 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
-
-Add Code Here
+```python
+a = 16
+print("Binary representation of", a, "is:", bin(a))
+```
 
 ## Output
 
+```text
+Binary representation of 16 is: 0b10000
+```
 ## Result
+The program converts `16` to its binary representation `0b10000` using `bin()`.
